@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "NTUSmartCampus",
+    "slug": "NTUSmartCampus",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to show you on the campus map and help navigate to buildings.",
+        "NSLocationAlwaysUsageDescription": "This app uses your location to show you on the campus map and help navigate to buildings."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyD-placeholder-replace-with-real-key"
+        }
+      },
+      "package": "com.fadiiiiii.NTUSmartCampus"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow NTU Smart Campus to use your location to show navigation on the campus map."
+        }
+      ],
+      "expo-asset",
+      "@react-native-community/datetimepicker"
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3fd31b1f-6650-4430-92b6-a67fef984a29"
+      }
+    }
+  }
+}
